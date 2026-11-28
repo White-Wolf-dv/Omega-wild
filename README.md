@@ -29,6 +29,12 @@
 - **Customizable Dark UI**: Switch between **4 dark base themes** (`GitHub`, `Obsidian`, `Dracula`, `Slate`) and **7 accent presets** or any custom **HEX color** — applied live across both the UI and preview, and automatically saved to `%AppData%\OmegaWild\settings.json`.
 - **Workflow Essentials**: Synchronized editor/preview scrolling (`Sync Scroll`), `RTL` preview toggle, quick insert buttons (`+ Badge`, `+ Table`, `+ Details`), one-click Markdown copy, and standalone HTML export.
 
+<br>
+<div align="center">
+  <img src="https://github.com/White-Wolf-dv/White-Wolf-dv/blob/main/Gif/44.gif" width="550" />
+</div>
+
+
 ## ⌨️ Keyboard Shortcuts
 
 | Shortcut | Action |
