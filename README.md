@@ -2,7 +2,7 @@
   <img src="Assets/omega-wild.png" alt="Omega Wild Logo" width="128" />
   <h1>⚡ Omega Wild</h1>
   <p><b>A fast, lightweight Live GitHub README Studio for Windows built on .NET 11</b></p>
-
+</div>
   <p>
     <img src="https://img.shields.io/badge/.NET-11.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 11" />
     <img src="https://img.shields.io/badge/Platform-Windows_x64-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows x64" />
