@@ -79,6 +79,11 @@ dotnet publish -c Release -r win-x64 --self-contained true
 - **Live Preview**: Microsoft Edge WebView2
 - **Installer**: Inno Setup
 
+<br>
+<div align="center">
+  <img src="https://github.com/White-Wolf-dv/White-Wolf-dv/blob/main/Gif/33.gif" width="550" />
+</div>
+
 ## 📄 License
 
 This project is licensed under the **PolyForm Noncommercial License 1.0.0**, with additional attribution requirements.
