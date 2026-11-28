@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SyntaxDefinition name="MarkdownDark" xmlns="http://icsharpcode.net/sharpdevelop/syntaxdefinition/2008">
+  <Color name="Heading" foreground="#79C0FF" fontWeight="bold" />
+  <Color name="Bold" foreground="#FFA657" fontWeight="bold" />
+  <Color name="Italic" foreground="#D2A8FF" fontStyle="italic" />
+  <Color name="InlineCode" foreground="#A5D6FF" background="#1F2937" />
+  <Color name="CodeBlock" foreground="#7EE787" />
+  <Color name="Link" foreground="#58A6FF" />
+  <Color name="HtmlTag" foreground="#7EE787" />
+  <Color name="HtmlAttr" foreground="#D2A8FF" />
+  <Color name="HtmlString" foreground="#A5D6FF" />
+  <Color name="Quote" foreground="#8B949E" fontStyle="italic" />
+  <Color name="AlertTag" foreground="#F0883E" fontWeight="bold" />
+  <Color name="ListMarker" foreground="#FF7B72" fontWeight="bold" />
+  <Color name="HorizontalRule" foreground="#484F58" fontWeight="bold" />
+
+  <RuleSet>
+    <!-- Fenced Code Blocks -->
+    <Span color="CodeBlock" multiline="true">
+      <Begin>^```.*$</Begin>
+      <End>^```\s*$</End>
+    </Span>
+
+    <!-- HTML Comments -->
+    <Span color="Quote" multiline="true">
+      <Begin>&lt;!--</Begin>
+      <End>--&gt;</End>
+    </Span>
+
+    <!-- HTML Tags -->
+    <Span color="HtmlTag" multiline="true">
+      <Begin>&lt;/?[a-zA-Z][a-zA-Z0-9]*</Begin>
+      <End>/?&gt;</End>
+      <RuleSet>
+        <Span color="HtmlString">
+          <Begin>"</Begin>
+          <End>"</End>
+        </Span>
+        <Span color="HtmlString">
+          <Begin>'</Begin>
+          <End>'</End>
+        </Span>
+        <Rule color="HtmlAttr">[a-zA-Z0-9_-]+(?=\s*=)</Rule>
+      </RuleSet>
+    </Span>
+
+    <!-- Headings -->
+    <Rule color="Heading">^\#{1,6}\s+.*$</Rule>
+
+    <!-- Horizontal Rules -->
+    <Rule color="HorizontalRule">^\s*(---|\*\*\*|___)\s*$</Rule>
+
+    <!-- GitHub Alerts -->
+    <Rule color="AlertTag">\[!(NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]</Rule>
+
+    <!-- Blockquotes -->
+    <Rule color="Quote">^\s*&gt;.*$</Rule>
+
+    <!-- Task Lists & Bullet Markers -->
+    <Rule color="ListMarker">^\s*([-*+]|\d+\.)\s+(\[[ xX]\]\s+)?</Rule>
+
+    <!-- Inline Code -->
+    <Span color="InlineCode">
+      <Begin>`</Begin>
+      <End>`</End>
+    </Span>
+
+    <!-- Images & Links -->
+    <Rule color="Link">!?\[[^\]]+\]\([^\)]+\)</Rule>
+
+    <!-- Bold -->
+    <Rule color="Bold">\*\*[^*]+\*\*</Rule>
+
+    <!-- Italic -->
+    <Rule color="Italic">(?&lt;!\*)\*[^*\r\n]+\*(?!\*)</Rule>
+  </RuleSet>
+</SyntaxDefinition>
