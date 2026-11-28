@@ -1,2 +1,81 @@
-# Omega-wild
-.
+<div align="center">
+  <img src="Assets/omega-wild.png" alt="Omega Wild Logo" width="128" />
+  <h1>⚡ Omega Wild</h1>
+  <p><b>A fast, lightweight Live GitHub README Studio for Windows built on .NET 11</b></p>
+
+  <p>
+    <img src="https://img.shields.io/badge/.NET-11.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 11" />
+    <img src="https://img.shields.io/badge/Platform-Windows_x64-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows x64" />
+    <img src="https://img.shields.io/github/v/release/White-Wolf-dv/OmegaWild?style=for-the-badge&color=58A6FF" alt="Latest Release" />
+    <img src="https://img.shields.io/github/license/White-Wolf-dv/OmegaWild?style=for-the-badge&color=3FB950" alt="MIT License" />
+  </p>
+</div>
+
+---
+
+## 🎯 Overview
+
+**Omega Wild** is a minimalist desktop Markdown IDE tailored specifically for crafting rich GitHub `README.md` files. It combines a responsive **AvalonEdit** code editor with a flicker-free **WebView2** live preview styled to match GitHub Dark mode — complete with VS Code-style tag suggestions, auto-closing HTML tags, and live theme customization.
+
+<!-- Uncomment the block below after adding Assets/screenshot.png
+<div align="center">
+  <img src="Assets/screenshot.png" alt="Omega Wild Screenshot" width="900" />
+</div>
+-->
+
+## ✨ Key Features
+
+- **VS Code-Style IntelliSense**: Trigger smart tag and snippet suggestions by typing `<`, `[`, `!`, `#`, triple backticks (```` ``` ````), or pressing `Ctrl + Space`.
+- **Auto-Closing HTML & Pair Matching**: Automatically closes HTML tags the moment you type `>` and pairs `(`, `"`, and `{` while keeping your cursor centered.
+- **Dark Markdown & HTML Syntax Highlighting**: Custom `.xshd` syntax theme designed for high contrast and readability on dark backgrounds.
+- **Flicker-Free GitHub Live Preview**: Real-time `Markdig` + `WebView2` rendering with full support for inline HTML, tables, task checklists, `<kbd>`, `<details>`, Shields.io badges, and GitHub Callout Alerts (`[!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]`, `[!CAUTION]`).
+- **Customizable Dark UI**: Switch between **4 dark base themes** (`GitHub`, `Obsidian`, `Dracula`, `Slate`) and **7 accent presets** or any custom **HEX color** — applied live across both the UI and preview, and automatically saved to `%AppData%\OmegaWild\settings.json`.
+- **Workflow Essentials**: Synchronized editor/preview scrolling (`Sync Scroll`), `RTL` preview toggle, quick insert buttons (`+ Badge`, `+ Table`, `+ Details`), one-click Markdown copy, and standalone HTML export.
+
+## ⌨️ Keyboard Shortcuts
+
+| Shortcut | Action |
+| :--- | :--- |
+| <kbd>Ctrl</kbd> + <kbd>Space</kbd> | Open full IntelliSense tag & snippet menu |
+| <kbd>Ctrl</kbd> + <kbd>N</kbd> | Create a new document |
+| <kbd>Ctrl</kbd> + <kbd>O</kbd> | Open an existing `.md` file |
+| <kbd>Ctrl</kbd> + <kbd>S</kbd> | Save current file |
+| <kbd>Ctrl</kbd> + <kbd>B</kbd> | Wrap selection in **bold** (`**text**`) |
+| <kbd>Ctrl</kbd> + <kbd>I</kbd> | Wrap selection in *italic* (`*text*`) |
+| <kbd>Ctrl</kbd> + <kbd>K</kbd> | Insert Markdown link (`[text](url)`) |
+
+## 📥 Installation
+
+### Option 1: Windows Installer (Recommended)
+1. Go to the [**Releases**](https://github.com/White-Wolf-dv/OmegaWild/releases) page.
+2. Download `OmegaWild-Setup-1.0.0-x64.exe`.
+3. Run the installer and launch **Omega Wild** from the Start Menu or Desktop.
+
+> [!NOTE]
+> Requires **Windows 10 / 11 (64-bit)** and Microsoft Edge WebView2 Runtime (pre-installed on modern Windows).
+
+### Option 2: Build from Source
+Ensure the **.NET 11 SDK** is installed on your machine, then run:
+
+```powershell
+dotnet restore
+dotnet run
+```
+
+To publish a standalone 64-bit Windows build:
+
+```powershell
+dotnet publish -c Release -r win-x64 --self-contained true
+```
+
+## 🛠️ Tech Stack
+
+- **Framework**: .NET 11 (`net11.0-windows`, WPF)
+- **Editor**: [AvalonEdit](https://github.com/icsharpcode/AvalonEdit)
+- **Markdown Engine**: [Markdig](https://github.com/xoofx/markdig)
+- **Live Preview**: Microsoft Edge WebView2
+- **Installer**: Inno Setup
+
+## 📄 License
+
+Distributed under the **MIT License**. See `LICENSE` for more information.
